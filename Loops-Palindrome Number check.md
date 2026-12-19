@@ -34,11 +34,7 @@ else:
 
 ## Output
 
-
-```text
-Enter a number: 121
-121 is a palindrome
-```
+![Output](./outputs/palindrome_number.png)
 
 ## Result
 

@@ -20,12 +20,7 @@ print("Sum:", f(num1, num2))
 
 ## Output
 
-
-```text
-Enter first number: 10
-Enter second number: 25
-Sum: 35
-```
+![Output](./outputs/lambda_addition.png)
 
 ## Result
 
